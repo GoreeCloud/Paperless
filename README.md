@@ -1,7 +1,7 @@
 # GoreeCloud Paperless
 
-Internal revision: rev.6
-Last edited: 2026-12-15T07:48:33+00:00
+Internal revision: rev.7
+Last edited: 2026-12-15T07:54:12+00:00
 External edition: not assigned
 
 Your documents. Your archive. Your control.
@@ -13,3 +13,5 @@ Private, independently self-hosted document management and archiving for persona
 Run the dependency-free local suite: `python3 -m unittest discover -s tests -v` (Python 3.12 tested).
 
 See [features](docs/FEATURES.md), [roadmap](docs/ROADMAP.md), [objectives](docs/OBJECTIVES.md), [provenance](IMPORTS.md), [security](SECURITY.md), and [license](LICENSE).
+
+The classification text foundation includes an unchanged upstream Snowball English stop-word dataset and an original bounded term-frequency adapter. This is not a trained classifier, OCR engine or search service. See [upstream qualification](docs/UPSTREAM-QUALIFICATION.md).

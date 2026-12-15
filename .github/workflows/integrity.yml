@@ -19,12 +19,13 @@ jobs:
       - name: Verify pinned import
         run: |
           test "$(git hash-object engines/paperless_ngx/tag_hierarchy.py)" = 8b63b42b63d6150ed4643d29e4c56303f5dc3ba1
+          test "$(git hash-object engines/paperless_ngx/_snowball_stopwords.py)" = 9e8888d6406afe327ea5dcf32cf18f0457c65203
           test "$(git hash-object LICENSE)" = 733c072369ca77331f392c40da7404c85c36542c
       - name: Run regression suite
         run: |
           python - <<'PY'
           import unittest
           result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover("tests"))
-          if not result.wasSuccessful() or result.skipped or result.testsRun < 105:
+          if not result.wasSuccessful() or result.skipped or result.testsRun < 119:
               raise SystemExit("Incomplete or failed regression suite")
           PY
