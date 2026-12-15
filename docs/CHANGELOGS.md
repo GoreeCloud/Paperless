@@ -1,7 +1,7 @@
 # Changelogs
 
-Internal revision: rev.4
-Last edited: 2026-12-15T07:43:42+00:00
+Internal revision: rev.5
+Last edited: 2026-12-15T07:48:33+00:00
 External edition: not assigned
 
 2026-12-15 — Initial source foundation: original streaming fingerprint and validated nested tag adapter; unchanged upstream tag hierarchy and GPL license; 28 local unit tests passed. No versioned release or deployment.
@@ -10,4 +10,6 @@ External edition: not assigned
 
 2026-12-15 — Reviewed-original storage and catalog coordination implemented; 19 new tests (64 total) pass locally. PR #2 and exact-main CI passed. No release.
 
-2026-12-15 — Smart Inbox local quarantine/review foundation, 23 additional tests (87 total) pass locally. Provider callbacks are synthetic; actual Wardveil integration remains gated. Hosted evidence is recorded on the corresponding PR.
+2026-12-15 — Smart Inbox local quarantine/review foundation, 23 additional tests (87 total) pass locally. Provider callbacks are synthetic; actual Wardveil integration remains gated. PR #3 and exact-main CI passed.
+
+2026-12-15 — Archive Capsules and bounded archive reconciliation; 18 additional tests (105 total) pass locally. Single-revision plaintext export and verification only; no full backup or automated restoration. Hosted evidence is recorded on the corresponding PR.
