@@ -1,7 +1,7 @@
 # Roadmap
 
-Internal revision: rev.5
-Last edited: 2026-12-15T07:48:33+00:00
+Internal revision: rev.6
+Last edited: 2026-12-15T07:54:12+00:00
 External edition: not assigned
 
 1. Narrow import foundation: pinned tag engine and original fingerprint locally tested. Public source admission verified. Required CI and protected main verified. Local metadata lineage and reviewed-original storage tested; authenticated PostgreSQL service, authenticated intake, live screening/owner approval integration, quarantine retention, coordinated backup/restore, online recovery qualification and shared-storage acceptance remain outstanding. Bounded quiescent inventory and single-revision capsules are locally tested.
@@ -10,3 +10,5 @@ External edition: not assigned
 4. Original clients and signature capabilities; accessibility and representative workflows.
 5. Six MIPS contract qualification and other ecosystem interfaces.
 6. Security, reproducible builds, backup/restore, release and separately authorized deployment. No release designation before acceptance.
+
+OCR and classifier source boundaries and pinned dependency inventory inspected. Second narrow upstream component (Snowball stop words) and original bounded text features locally tested. Remaining: actual OCR toolchain, isolated worker, complete dependency/license/advisory closure and permission-scoped model/search integration.
