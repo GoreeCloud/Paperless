@@ -1,0 +1,30 @@
+name: Paperless integrity
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  unit-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4 pinned
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5 pinned
+        with:
+          python-version: '3.12'
+      - name: Verify pinned import
+        run: |
+          test "$(git hash-object engines/paperless_ngx/tag_hierarchy.py)" = 8b63b42b63d6150ed4643d29e4c56303f5dc3ba1
+          test "$(git hash-object LICENSE)" = 733c072369ca77331f392c40da7404c85c36542c
+      - name: Run regression suite
+        run: |
+          python - <<'PY'
+          import unittest
+          result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover("tests"))
+          if not result.wasSuccessful() or result.skipped or result.testsRun < 45:
+              raise SystemExit("Incomplete or failed regression suite")
+          PY
