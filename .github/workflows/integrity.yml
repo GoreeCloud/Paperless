@@ -25,6 +25,6 @@ jobs:
           python - <<'PY'
           import unittest
           result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover("tests"))
-          if not result.wasSuccessful() or result.skipped or result.testsRun < 64:
+          if not result.wasSuccessful() or result.skipped or result.testsRun < 87:
               raise SystemExit("Incomplete or failed regression suite")
           PY
